@@ -1,0 +1,1069 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#050507">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kartik Vij Portfolio">
+  <meta property="og:title" content="Kartik Vij — Video Editor &amp; Motion Designer">
+  <meta property="og:description" content="Video editor and motion designer. Brand films, long-form edits, reels and AI films.">
+  <meta property="og:image" content="https://aaryan-rana-portfolio.pages.dev/media/posters/hero-still.jpg?v=2">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23050507'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-style='italic' font-size='30' fill='%23f4f2f8' text-anchor='middle'%3EKV%3C/text%3E%3C/svg%3E">
+  <title>Kartik Vij Portfolio</title>
+  <meta name="description" content="Kartik Vij: video editor and motion designer. Featured films, long-form edits, reels and AI films.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&display=swap">
+  <style>
+    :root {
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+      color-scheme: dark;
+      --void: #050507;
+      --ink: #0c0d12;
+      --paper: #f4f2f8;
+      --mute: #a19eb0;
+      --faint: #6a6777;
+      --line: rgba(255, 255, 255, .08);
+      --line-2: rgba(255, 255, 255, .16);
+      --accent: #cdb8ff;
+      --violet: #6d5efc;
+      --sky: #4aa8ff;
+      --f-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      --f-serif: "DM Serif Display", "Playfair Display", Georgia, "Times New Roman", serif;
+      --maxw: 1320px;
+      --gut: clamp(16px, 4vw, 56px);
+      --nav-h: 72px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box }
+    [hidden] { display: none !important }
+    html { background: var(--ink); scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 8px) }
+    body { margin: 0; background: transparent; color: var(--paper); font: 400 16px/1.6 var(--f-sans); font-feature-settings: "cv11", "ss01"; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; overflow-x: clip }
+    html.lb-open { overflow: hidden }
+    img, video { max-width: 100%; display: block }
+    a { color: inherit; text-decoration: none }
+    button { font: inherit; color: inherit }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px }
+    ::selection { background: var(--violet); color: #fff }
+    .sr { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap }
+    em { font-family: var(--f-serif); font-style: italic; font-weight: 400; letter-spacing: -.005em }
+
+    /* ---------- Caption Mind backdrop ---------- */
+    .site-bg { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; background: var(--ink) }
+    .blob { position: absolute; display: block; border-radius: 50%; will-change: transform; transform: scale(1.35) }
+    .b1 { top: -14%; left: -12%; width: 54vw; height: 50vw; background: radial-gradient(circle at 34% 32%, rgba(58, 46, 150, .20), rgba(58, 46, 150, .07) 38%, transparent 70%); animation: drift1 46s ease-in-out infinite }
+    .b2 { top: 6%; right: -16%; width: 56vw; height: 52vw; background: radial-gradient(circle at 58% 42%, rgba(74, 168, 255, .26), rgba(74, 168, 255, .09) 40%, transparent 72%); animation: drift2 58s ease-in-out infinite }
+    .b3 { top: 20%; right: 2%; width: 34vw; height: 32vw; background: radial-gradient(circle at 50% 50%, rgba(140, 120, 255, .18), rgba(140, 120, 255, .06) 40%, transparent 70%); animation: drift3 52s ease-in-out infinite }
+    .b4 { top: 52%; left: -10%; width: 48vw; height: 44vw; background: radial-gradient(circle at 44% 52%, rgba(74, 120, 220, .14), rgba(74, 120, 220, .05) 42%, transparent 74%); animation: drift1 64s ease-in-out infinite reverse }
+    .b5 { top: 70%; right: -12%; width: 50vw; height: 46vw; background: radial-gradient(circle at 56% 46%, rgba(109, 94, 252, .12), rgba(109, 94, 252, .045) 42%, transparent 75%); animation: drift2 50s ease-in-out infinite reverse }
+    .b6 { top: 88%; left: 4%; width: 44vw; height: 42vw; background: radial-gradient(circle at 50% 50%, rgba(74, 168, 255, .09), rgba(74, 168, 255, .035) 42%, transparent 75%); animation: drift3 60s ease-in-out infinite }
+    .site-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10, 11, 16, .72) 0%, rgba(10, 11, 16, .22) 26%, transparent 46%), linear-gradient(0deg, rgba(10, 11, 16, .55) 0%, transparent 30%) }
+    .site-grain { position: absolute; inset: 0; opacity: .07; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E") }
+    @keyframes drift1 { 0%, 100% { transform: translate(0, 0) scale(1.35) } 50% { transform: translate(6%, 5%) scale(1.48) } }
+    @keyframes drift2 { 0%, 100% { transform: translate(0, 0) scale(1.35) } 50% { transform: translate(-7%, 4%) scale(1.46) } }
+    @keyframes drift3 { 0%, 100% { transform: translate(0, 0) scale(1.35) } 50% { transform: translate(4%, -6%) scale(1.5) } }
+
+    .wrap { width: 100%; max-width: var(--maxw); margin-inline: auto; padding-inline: var(--gut) }
+    .wrap.wide { max-width: 1560px }
+
+    /* ---------- nav ---------- */
+    .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 50; padding-top: env(safe-area-inset-top, 0px); transition: background-color .4s, border-color .4s, -webkit-backdrop-filter .4s, backdrop-filter .4s; border-bottom: 1px solid transparent }
+    .nav.is-solid { background: rgba(12, 13, 18, .62); -webkit-backdrop-filter: blur(16px) saturate(140%); backdrop-filter: blur(16px) saturate(140%); border-bottom-color: var(--line) }
+    .nav-in { height: var(--nav-h); display: flex; align-items: center; gap: 28px; max-width: 1560px }
+    .brand { font-weight: 600; font-size: 15px; letter-spacing: -.01em; white-space: nowrap }
+    .links { display: flex; gap: 4px; margin-left: auto }
+    .links a { font-size: 14px; color: var(--mute); padding: 8px 14px; border-radius: 999px; transition: color .2s }
+    .links a:hover, .links a.is-on { color: var(--paper) }
+    .pill { display: inline-flex; align-items: center; gap: 8px; padding: 11px 20px; border-radius: 999px; border: 1px solid var(--line-2); font-size: 14px; font-weight: 500; white-space: nowrap; transition: background-color .25s, color .25s, border-color .25s; cursor: pointer; background: transparent }
+    .pill:hover { background: var(--paper); color: var(--void); border-color: var(--paper) }
+    .pill svg { width: 15px; height: 15px }
+    .playhead { position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; background: linear-gradient(90deg, var(--violet), var(--sky)); transform-origin: 0 50%; transform: scaleX(0) }
+    @media (max-width:900px) { .links { display: none } .nav .pill { margin-left: auto } }
+
+    /* ---------- hero: black edit bay ---------- */
+    .hero { position: relative; height: 240vh; background: var(--void) }
+    .hero-pin { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; background: var(--void) center/cover no-repeat }
+    .hero-pin.no-3d { background-image: url('https://aaryan-rana-portfolio.pages.dev/media/posters/hero-still.webp?v=2') }
+    .hero-pin canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity 1.6s ease }
+    .hero-pin canvas.is-on { opacity: 1 }
+    .hero-shade { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 50% 40%, transparent 45%, rgba(5, 5, 7, .75) 100%), linear-gradient(0deg, rgba(5, 5, 7, .9) 0%, rgba(5, 5, 7, 0) 38%) }
+    .hero-copy { position: absolute; left: var(--gut); right: var(--gut); bottom: clamp(36px, 8vh, 88px); pointer-events: none; will-change: opacity, transform }
+    .hero-line { margin: 0; font: 300 clamp(38px, 4.6vw, 78px)/1.04 var(--f-sans); letter-spacing: -.045em }
+    .hero-line em { font-size: 1.06em; letter-spacing: -.02em }
+    .hero-side { position: absolute; right: calc(var(--gut) - 8px); top: 50%; white-space: nowrap; transform: translateY(-50%) rotate(180deg); writing-mode: vertical-rl; display: flex; gap: 18px; align-items: center; font-size: 12px; letter-spacing: .24em; text-transform: uppercase; color: var(--mute); pointer-events: none; will-change: opacity }
+    .hero-side b { font-weight: 500; color: var(--paper) }
+    .hero-side i { width: 1px; height: 48px; background: var(--line-2) }
+    .hero-cue { position: absolute; right: var(--gut); bottom: clamp(36px, 8vh, 88px); display: flex; align-items: center; gap: 12px; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--faint); pointer-events: none }
+    .hero-cue span { position: relative; width: 44px; height: 1px; background: var(--line-2); overflow: hidden }
+    .hero-cue span::after { content: ""; position: absolute; inset: 0; background: var(--paper); transform: translateX(-100%); animation: cue 2.4s cubic-bezier(.6, 0, .2, 1) infinite }
+    @keyframes cue { to { transform: translateX(100%) } }
+    @media (max-width:760px) {
+      .hero { height: 200vh }
+      .hero-line { font-size: clamp(38px, 11vw, 56px) }
+      .hero-side { display: none }
+      .hero-cue { bottom: auto; top: calc(var(--nav-h) + env(safe-area-inset-top, 0px) + 8px); right: var(--gut) }
+    }
+
+    /* ---------- section heads ---------- */
+    .sec { position: relative; padding-block: clamp(64px, 9vw, 140px) 0 }
+    .head { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: end; gap: 12px 28px; padding-bottom: 22px; margin-bottom: clamp(24px, 3.4vw, 44px); border-bottom: 1px solid var(--line) }
+    .idx { align-self: start; padding-top: .7em; font-size: 13px; font-weight: 500; color: var(--accent); font-variant-numeric: tabular-nums; letter-spacing: .04em }
+    .h2 { margin: 0; font: 400 clamp(38px, 5.4vw, 84px)/1 var(--f-sans); letter-spacing: -.045em; text-wrap: balance }
+    .h2 em { letter-spacing: -.02em }
+    .meta { font-size: 14px; color: var(--mute); white-space: nowrap; padding-bottom: .5em }
+    @media (max-width:760px) { .head { grid-template-columns: auto minmax(0, 1fr) } .meta { grid-column: 2; white-space: normal; padding-bottom: 0 } }
+
+    /* ---------- player ---------- */
+    .player { position: relative; width: 100%; aspect-ratio: 16/9; overflow: hidden; background: #000; isolation: isolate; container-type: inline-size; border-radius: inherit }
+    .player.is-tall { aspect-ratio: 9/16 }
+    .player video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #000 }
+    .player:fullscreen { aspect-ratio: auto; width: 100%; height: 100%; border-radius: 0 }
+    .p-cover { position: absolute; inset: 0; z-index: 2; display: flex; align-items: flex-end; margin: 0; padding: 0; border: 0; cursor: pointer; text-align: left; background: #000 center/cover no-repeat }
+    .p-cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0, 0, 0, .6), rgba(0, 0, 0, 0) 45%) }
+    .p-big { position: absolute; left: 50%; top: 50%; z-index: 1; width: clamp(56px, 9cqi, 96px); aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; transform: translate(-50%, -50%); background: rgba(255, 255, 255, .12); border: 1px solid rgba(255, 255, 255, .34); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); transition: transform .35s, background-color .35s, color .35s }
+    .p-big svg { width: 32%; height: 32%; margin-left: 6% }
+    .p-cover:hover .p-big, .p-cover:focus-visible .p-big { transform: translate(-50%, -50%) scale(1.06); background: var(--paper); color: var(--void) }
+    .p-row { position: relative; z-index: 1; display: flex; align-items: center; gap: clamp(12px, 2cqi, 20px); padding: clamp(14px, 3cqi, 32px) }
+    .p-row .p-big { position: relative; left: auto; top: auto; flex: none; width: clamp(52px, 6.5cqi, 80px); transform: none }
+    .p-cover:hover .p-row .p-big, .p-cover:focus-visible .p-row .p-big { transform: scale(1.06) }
+    .p-label { display: flex; flex-direction: column; gap: 4px }
+    .p-label b { font: 500 clamp(17px, 2.4cqi, 28px)/1.1 var(--f-sans); letter-spacing: -.02em }
+    .p-label span { font-size: 13px; color: rgba(255, 255, 255, .72) }
+    .player.is-started .p-cover { opacity: 0; visibility: hidden; transition: opacity .35s, visibility 0s .35s }
+    .p-bar { position: absolute; z-index: 3; left: clamp(8px, 1.6cqi, 16px); right: clamp(8px, 1.6cqi, 16px); bottom: clamp(8px, 1.6cqi, 16px); display: flex; align-items: center; gap: 6px; padding: 5px 8px; border-radius: 14px; background: rgba(8, 8, 12, .62); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border: 1px solid var(--line); opacity: 0; transform: translateY(8px); pointer-events: none; transition: opacity .25s, transform .25s }
+    .player.is-started.is-paused .p-bar, .player.is-started:focus-within .p-bar, .player.is-started.show-bar .p-bar { opacity: 1; transform: none; pointer-events: auto }
+    @media (hover:hover) { .player.is-started:hover .p-bar { opacity: 1; transform: none; pointer-events: auto } }
+    .p-btn { flex: none; width: 36px; height: 36px; display: grid; place-items: center; border: 0; border-radius: 10px; background: transparent; color: var(--paper); cursor: pointer }
+    .p-btn:hover { background: rgba(255, 255, 255, .1) }
+    .p-btn svg { width: 18px; height: 18px }
+    .p-tc { font-size: 12px; font-weight: 500; font-variant-numeric: tabular-nums; color: var(--faint); white-space: nowrap; padding-inline: 4px }
+    .p-tc .p-cur { color: var(--paper) }
+    .p-scrub { position: relative; flex: 1; min-width: 40px; height: 30px; display: flex; align-items: center; cursor: pointer; touch-action: none; border-radius: 6px }
+    .p-track { position: relative; width: 100%; height: 3px; border-radius: 3px; background: rgba(255, 255, 255, .16); overflow: hidden }
+    .p-buf, .p-fill { position: absolute; inset: 0; transform-origin: 0 50%; transform: scaleX(0) }
+    .p-buf { background: rgba(255, 255, 255, .22) }
+    .p-fill { background: var(--paper) }
+    .p-knob { position: absolute; top: 50%; left: 0; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: var(--paper); transform: scale(0); transition: transform .15s }
+    .p-scrub:hover .p-knob, .p-scrub:focus-visible .p-knob, .p-scrub.is-drag .p-knob { transform: scale(1) }
+    .p-spin { position: absolute; left: 50%; top: 50%; z-index: 4; width: 44px; height: 44px; margin: -22px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, .18); border-top-color: var(--paper); animation: spin .8s linear infinite; display: none; pointer-events: none }
+    .player.is-buffering .p-spin { display: block }
+    @keyframes spin { to { transform: rotate(360deg) } }
+    .p-err { position: absolute; z-index: 5; left: 16px; right: 16px; top: 16px; margin: 0; padding: 10px 14px; border-radius: 10px; background: rgba(30, 10, 16, .9); border: 1px solid rgba(255, 93, 108, .45); font-size: 14px; line-height: 1.45 }
+    @container (max-width:400px) { .p-sep, .p-dur { display: none } .p-btn { width: 32px; height: 32px } }
+    @container (max-width:250px) { .p-tc, .p-fs { display: none } .p-bar { gap: 2px; padding: 4px } }
+
+    /* ---------- 02 long-form ---------- */
+    .monitor { max-width: 1120px; margin-inline: auto }
+    .mon-body { border-radius: 22px; padding: clamp(8px, 1vw, 12px); background: linear-gradient(180deg, #1c1c22, #0e0e12 70%); border: 1px solid rgba(255, 255, 255, .09); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .07), 0 60px 120px -50px rgba(0, 0, 0, .9) }
+    .mon-top { display: flex; justify-content: space-between; gap: 12px; padding: 2px 6px 10px; font-size: 12px; color: var(--faint); font-variant-numeric: tabular-nums }
+    .mon-top b { font-weight: 500; color: var(--mute) }
+    .mon-screen { border-radius: 12px; overflow: hidden }
+    .mon-chin { height: 26px; display: grid; place-items: center }
+    .mon-chin i { width: 5px; height: 5px; border-radius: 50%; background: #fff; opacity: .6 }
+    .mon-neck { width: 12%; height: clamp(30px, 4.4vw, 56px); margin: 0 auto; background: linear-gradient(90deg, #121216, #26262d 50%, #121216); clip-path: polygon(22% 0, 78% 0, 100% 100%, 0 100%) }
+    .mon-foot { width: 30%; height: 8px; margin: 0 auto; border-radius: 0 0 10px 10px; background: linear-gradient(#26262d, #101014) }
+    .mon-cap { display: flex; justify-content: space-between; gap: 12px; max-width: 1120px; margin: 22px auto 0; font-size: 14px; color: var(--mute) }
+    .mon-cap b { font-weight: 500; color: var(--paper) }
+    @media (max-width:560px) { .mon-cap { flex-direction: column; gap: 4px } }
+    .wide-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2vw, 28px); margin-top: clamp(56px, 7vw, 96px) }
+    @media (max-width:900px) { .wide-grid { grid-template-columns: minmax(0, 1fr) } }
+    .card { display: flex; flex-direction: column; justify-content: flex-start; width: 100%; padding: 0; margin: 0; border: 0; background: none; color: inherit; text-align: left; cursor: pointer }
+    .thumb { position: relative; display: block; aspect-ratio: 16/9; border-radius: 14px; overflow: hidden; background: #111; box-shadow: 0 0 0 1px var(--line) }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform .9s cubic-bezier(.2, .7, .2, 1) }
+    .card:hover .thumb img { transform: scale(1.04) }
+    .hov { position: absolute; inset: 0; display: grid; place-items: center; opacity: 0; transition: opacity .3s; background: rgba(0, 0, 0, .25) }
+    .card:hover .hov, .card:focus-visible .hov, .reel:hover .hov, .reel:focus-visible .hov { opacity: 1 }
+    .play-dot { width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; background: var(--paper); color: var(--void) }
+    .play-dot svg { width: 18px; height: 18px; margin-left: 3px }
+    .card .info { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 14px 2px 0 }
+    .ct { font-size: 17px; font-weight: 500; letter-spacing: -.015em }
+    .cm { font-size: 13px; color: var(--mute); white-space: nowrap; font-variant-numeric: tabular-nums }
+
+    /* ---------- 03 reels ---------- */
+    .filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 24px }
+    .chip { padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line-2); background: transparent; color: var(--mute); font-size: 13px; font-weight: 500; cursor: pointer; transition: color .2s, background-color .2s, border-color .2s }
+    .chip:hover { color: var(--paper) }
+    .chip[aria-pressed="true"] { background: var(--paper); border-color: var(--paper); color: var(--void) }
+    .reel-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(12px, 1.5vw, 20px) }
+    @media (max-width:1100px) { .reel-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) } }
+    @media (max-width:700px) { .reel-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) } }
+    .reel { position: relative; display: block; width: 100%; aspect-ratio: 9/16; margin: 0; padding: 0; border: 0; border-radius: 16px; overflow: hidden; background: #111; color: inherit; text-align: left; cursor: pointer; box-shadow: 0 0 0 1px var(--line); transition: transform .5s cubic-bezier(.2, .7, .2, 1), box-shadow .5s }
+    .reel:hover { transform: translateY(-6px); box-shadow: 0 0 0 1px var(--line-2), 0 34px 60px -30px rgba(0, 0, 0, .9) }
+    .reel img, .reel video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover }
+    .reel video { opacity: 0; transition: opacity .4s }
+    .reel.is-prev video { opacity: 1 }
+    .reel .dur { position: absolute; z-index: 1; top: 12px; right: 12px; padding: 5px 9px; border-radius: 999px; background: rgba(0, 0, 0, .5); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); font-size: 11.5px; font-weight: 500; font-variant-numeric: tabular-nums }
+    .reel .meta2 { position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; padding: 56px 16px 16px; background: linear-gradient(to top, rgba(0, 0, 0, .88), rgba(0, 0, 0, .45) 55%, transparent) }
+    .reel .rt { display: block; font-size: clamp(15px, 1.25vw, 18px); font-weight: 500; line-height: 1.2; letter-spacing: -.015em }
+    .reel .rc { display: block; margin-top: 4px; font-size: 12.5px; color: rgba(255, 255, 255, .64) }
+    .reel .bar { position: absolute; z-index: 2; left: 0; bottom: 0; width: 100%; height: 2px; background: var(--paper); transform-origin: 0 50%; transform: scaleX(0) }
+    .reel-cta { display: flex; flex-direction: column; justify-content: flex-end; gap: 14px; padding: 22px; background: linear-gradient(180deg, rgba(255, 255, 255, .04), rgba(255, 255, 255, .01)); box-shadow: 0 0 0 1px var(--line-2) }
+    .reel-cta .big { font: 300 clamp(28px, 2.6vw, 40px)/1.05 var(--f-sans); letter-spacing: -.04em }
+    .reel-cta .go { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; color: var(--accent) }
+
+    /* ---------- 04 AI ---------- */
+    .ai-stage { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(12px, 1.6vw, 26px); perspective: 2000px; padding-top: 12px }
+    .phone { display: flex; flex-direction: column; gap: 14px; min-width: 0 }
+    .phone-body { border-radius: 28px; padding: 7px; background: linear-gradient(160deg, #26252c, #0c0c10); box-shadow: 0 0 0 1px rgba(255, 255, 255, .08), 0 50px 100px -46px rgba(109, 94, 252, .5); transform: rotateY(calc(var(--o) * -9deg)) translateY(calc(var(--a) * 22px)) scale(calc(1 - var(--a) * .03)); transition: transform .8s cubic-bezier(.2, .7, .2, 1) }
+    .phone-body .player { border-radius: 22px }
+    .phone:hover .phone-body, .phone:focus-within .phone-body { transform: translateY(-6px) }
+    .phone .cap { display: flex; flex-direction: column; gap: 2px; padding-inline: 4px; font-size: 13px; color: var(--mute); transform: translateY(calc(var(--a) * 22px)) }
+    .phone .cap b { font-weight: 500; font-size: 14px; color: var(--paper); letter-spacing: -.01em }
+    @media (max-width:980px) {
+      .ai-stage { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; margin-inline: calc(var(--gut) * -1); padding: 12px var(--gut) 8px; scrollbar-width: none }
+      .ai-stage::-webkit-scrollbar { display: none }
+      .phone { flex: 0 0 min(58vw, 280px); scroll-snap-align: center }
+      .phone-body, .phone .cap { transform: none !important }
+    }
+
+    /* ---------- 05 about ---------- */
+    .about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 96px); align-items: end }
+    @media (max-width:900px) { .about { grid-template-columns: minmax(0, 1fr) } }
+    .about .h2 { font-size: clamp(48px, 7vw, 112px) }
+    .about p { margin: 0 0 28px; max-width: 44ch; font-size: clamp(17px, 1.4vw, 20px); line-height: 1.6; color: var(--mute); text-wrap: pretty }
+    .about p b { color: var(--paper); font-weight: 500 }
+    .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 0; padding-top: 18px; border-top: 1px solid var(--line) }
+    .facts dt { font-size: 12px; color: var(--faint); letter-spacing: .04em; margin-bottom: 4px }
+    .facts dd { margin: 0; font-size: 15px; font-weight: 500 }
+    @media (max-width:480px) { .facts { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) } }
+
+    /* ---------- tools marquee ---------- */
+    .logos { padding-block: clamp(64px, 8vw, 120px) 0 }
+    .marquee { overflow: hidden; -webkit-mask: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); mask: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent) }
+    .track { display: flex; width: max-content; animation: slide 38s linear infinite }
+    .marquee:hover .track { animation-play-state: paused }
+    @keyframes slide { to { transform: translateX(-50%) } }
+    .logo { display: flex; align-items: center; gap: 16px; padding-inline: clamp(28px, 4vw, 56px); font-size: clamp(16px, 1.5vw, 20px); font-weight: 500; letter-spacing: -.01em; color: var(--mute); white-space: nowrap }
+    .logo .ic { width: clamp(48px, 4.4vw, 64px); aspect-ratio: 1; border-radius: clamp(12px, 1.1vw, 16px); display: grid; place-items: center; font-size: clamp(18px, 1.7vw, 24px); font-weight: 600; letter-spacing: -.02em; background: var(--b); color: var(--f); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--f) 55%, transparent) }
+
+    /* ---------- 06 contact ---------- */
+    .contact { text-align: center; padding-block: clamp(96px, 12vw, 180px) clamp(64px, 8vw, 110px) }
+    .contact .h2 { font-size: clamp(48px, 8vw, 132px); font-weight: 300 }
+    .reach { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 40px }
+    .reach .pill { padding: 14px 22px; font-size: 15px }
+    .reach .pill span { color: var(--mute); font-size: 13px; transition: color .25s }
+    .reach .pill:hover span { color: rgba(5, 5, 7, .6) }
+    .where { margin-top: 22px; font-size: 14px; color: var(--faint) }
+    .foot { border-top: 1px solid var(--line); padding-block: 24px calc(24px + env(safe-area-inset-bottom, 0px)) }
+    .foot .wrap { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; color: var(--faint); max-width: 1560px }
+    .foot a:hover { color: var(--paper) }
+
+    /* ---------- lightbox ---------- */
+    .lb { position: fixed; inset: 0; z-index: 80; display: flex; align-items: center; justify-content: center; padding: calc(env(safe-area-inset-top, 0px) + 72px) 20px calc(env(safe-area-inset-bottom, 0px) + 20px) }
+    .lb-bg { position: absolute; inset: 0; background: rgba(3, 3, 5, .92); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px) }
+    .lb-panel { position: relative; display: flex; align-items: center; gap: clamp(22px, 3vw, 48px); max-width: 100%; max-height: 100%; animation: lbIn .45s cubic-bezier(.2, .7, .2, 1) }
+    @keyframes lbIn { from { opacity: .001; transform: translateY(16px) scale(.985) } }
+    .lb-media { flex: none; border-radius: 16px; overflow: hidden; box-shadow: 0 0 0 1px var(--line), 0 50px 120px -40px rgba(0, 0, 0, .9) }
+    .lb-media.tall .player { width: calc(min(100vh - 140px, 880px) * 9 / 16) }
+    .lb-panel.is-wide { flex-direction: column; align-items: stretch; width: min(1240px, 100%, calc((100vh - 250px) * 16 / 9)) }
+    .lb-info { display: flex; flex-direction: column; gap: 22px; width: min(300px, 100%) }
+    .lb-panel.is-wide .lb-info { width: 100%; flex-direction: row; justify-content: space-between; align-items: center }
+    .lb-text { display: flex; flex-direction: column; gap: 6px }
+    .lb-info h3 { margin: 0; font: 400 clamp(26px, 2.4vw, 36px)/1.1 var(--f-sans); letter-spacing: -.035em }
+    .lb-sub { font-size: 14px; color: var(--mute); font-variant-numeric: tabular-nums }
+    .lb-nav { display: flex; align-items: center; gap: 8px }
+    .lb-count { min-width: 60px; text-align: center; font-size: 13px; color: var(--faint); font-variant-numeric: tabular-nums }
+    .round { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--line-2); background: transparent; color: var(--paper); cursor: pointer; transition: background-color .2s, color .2s }
+    .round:hover { background: var(--paper); color: var(--void) }
+    .round svg { width: 18px; height: 18px }
+    .round:disabled { opacity: .3; cursor: default; background: transparent; color: var(--paper) }
+    .lb-close { position: fixed; z-index: 2; top: calc(env(safe-area-inset-top, 0px) + 14px); right: 16px; width: 48px; height: 48px }
+    @media (max-width:760px) {
+      .lb { align-items: flex-start; overflow-y: auto; padding-inline: 16px }
+      .lb-panel, .lb-panel.is-wide { flex-direction: column; align-items: stretch; width: 100%; max-height: none }
+      .lb-media.tall { align-self: center }
+      .lb-media.tall .player { width: min(calc(100vw - 32px), calc((100vh - 220px) * 9 / 16)) }
+      .lb-info, .lb-panel.is-wide .lb-info { width: 100%; flex-direction: row; justify-content: space-between; align-items: center }
+    }
+
+    @media (prefers-reduced-motion:reduce) {
+      html { scroll-behavior: auto }
+      *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important }
+      .blob { animation: none !important }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="site-bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span><span class="blob b5"></span><span class="blob b6"></span><span class="site-grain"></span></div>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="#top">Kartik Vij</a>
+      <nav class="links" aria-label="Sections">
+        <a href="#work">Work</a>
+        <a href="#reels">Reels</a>
+        <a href="#ai">AI Films</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="pill" href="#contact">Contact</a>
+    </div>
+    <div class="playhead" id="playhead"></div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-label="Introduction">
+      <div class="hero-pin" id="hero-pin">
+        <canvas id="scene" aria-hidden="true"></canvas>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-copy" id="hero-copy">
+          <h1 class="hero-line"><span class="sr">Kartik Vij, video editor. </span>Frame by frame,<br><em>story</em> by story.</h1>
+        </div>
+        <div class="hero-side" id="hero-side"><b>Kartik Vij</b><i></i><span>Video Editor · Motion Designer</span></div>
+        <div class="hero-cue" id="hero-cue"><span></span>Scroll</div>
+      </div>
+    </section>
+
+    <!-- ============ 01 FEATURED ============ -->
+    <section class="sec" id="work" aria-labelledby="h-feat">
+      <div class="wrap">
+        <header class="head"><span class="idx">01</span>
+          <h2 class="h2" id="h-feat">Aurelio <em>website film</em></h2><span class="meta">Luxury door hardware · 03:20</span>
+        </header>
+        <div class="monitor">
+          <div class="mon-body">
+            <div class="mon-top"><b>Aurelio_website_film.mp4</b><span>FHD · 30p · 03:20</span></div>
+            <div class="mon-screen">
+              <div id="featured-player"></div>
+            </div>
+            <div class="mon-chin"><i></i></div>
+          </div>
+          <div class="mon-neck" aria-hidden="true"></div>
+          <div class="mon-foot" aria-hidden="true"></div>
+        </div>
+        <div class="mon-cap"><b>Aurelio Website Film</b><span>Product macros · UI walkthrough · kinetic type</span></div>
+      </div>
+    </section>
+
+    <!-- ============ 02 LONG-FORM ============ -->
+    <section class="sec" id="longform" aria-labelledby="h-long">
+      <div class="wrap">
+        <header class="head"><span class="idx">02</span>
+          <h2 class="h2" id="h-long">Made for the <em>big screen</em></h2><span class="meta">YouTube · Corporate · Explainers</span>
+        </header>
+        <div class="monitor">
+          <div class="mon-body">
+            <div class="mon-top"><b>Kartik_v2.mp4</b><span>UHD · 24p · 00:47</span></div>
+            <div class="mon-screen">
+              <div id="monitor-player"></div>
+            </div>
+            <div class="mon-chin"><i></i></div>
+          </div>
+          <div class="mon-neck" aria-hidden="true"></div>
+          <div class="mon-foot" aria-hidden="true"></div>
+        </div>
+        <div class="mon-cap"><b>YouTube Creator Edit</b><span>Talking head · captions · screen graphics</span></div>
+        <div class="wide-grid" id="wide-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ 03 REELS ============ -->
+    <section class="sec" id="reels" aria-labelledby="h-reels">
+      <div class="wrap">
+        <header class="head"><span class="idx">03</span>
+          <h2 class="h2" id="h-reels">Reels that <em>stop the scroll</em></h2><span class="meta">9:16 · Hover to preview</span>
+        </header>
+        <div class="filters" role="group" aria-label="Filter reels" id="filters"></div>
+        <div class="reel-grid" id="reel-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ 04 AI ============ -->
+    <section class="sec" id="ai" aria-labelledby="h-ai">
+      <div class="wrap">
+        <header class="head"><span class="idx">04</span>
+          <h2 class="h2" id="h-ai">Generated, <em>then directed</em></h2><span class="meta">Five AI films · 9:16</span>
+        </header>
+        <div class="ai-stage" id="ai-stage"></div>
+      </div>
+    </section>
+
+    <!-- ============ 05 ABOUT ============ -->
+    <section class="sec" id="about" aria-labelledby="h-about">
+      <div class="wrap">
+        <div class="about">
+          <div><span class="idx" style="display:block;margin-bottom:18px">05</span>
+            <h2 class="h2" id="h-about">Hi, I'm <em>Kartik.</em></h2>
+          </div>
+          <div>
+            <p>Video editor and motion designer. <b>2.5+ years</b> of ads, UGC and brand films, cut for retention.</p>
+            <dl class="facts">
+              <div><dt>Agency</dt><dd>Brand Monkey</dd></div>
+              <div><dt>Since</dt><dd>Sep 2023</dd></div>
+              <div><dt>Based in</dt><dd>Ghaziabad, India</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TOOLS ============ -->
+    <section class="logos" aria-label="Tools">
+      <div class="marquee">
+        <div class="track" id="track"></div>
+      </div>
+    </section>
+
+    <!-- ============ 06 CONTACT ============ -->
+    <section class="contact" id="contact" aria-labelledby="h-contact">
+      <div class="wrap">
+        <h2 class="h2" id="h-contact">Let's work <em>together.</em></h2>
+        <div class="reach">
+          <button class="pill" type="button" data-copy="kartik.vij2004@gmail.com" data-target="v-email"><b id="v-email" style="font-weight:500">kartik.vij2004@gmail.com</b><span>Copy</span></button>
+          <button class="pill" type="button" data-copy="+919625385431" data-target="v-phone"><b id="v-phone" style="font-weight:500">+91 96253 85431</b><span>Copy</span></button>
+        </div>
+        <p class="where">Ghaziabad, Uttar Pradesh · <a href="mailto:kartik.vij2004@gmail.com">Open mail app</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap"><span>© 2026 Kartik Vij</span><a href="#top">Back to top ↑</a></div>
+  </footer>
+
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
+    <div class="lb-bg" data-close></div>
+    <button class="round lb-close" type="button" data-close aria-label="Close player"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></button>
+    <div class="lb-panel" id="lb-panel">
+      <div class="lb-media" id="lb-media"></div>
+      <div class="lb-info">
+        <div class="lb-text">
+          <h3 id="lb-title"></h3><span class="lb-sub" id="lb-sub"></span>
+        </div>
+        <div class="lb-nav">
+          <button class="round" type="button" id="lb-prev" aria-label="Previous video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button>
+          <span class="lb-count" id="lb-count"></span>
+          <button class="round" type="button" id="lb-next" aria-label="Next video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      'use strict';
+      const MEDIA_BASE = 'https://aaryan-rana-portfolio.pages.dev/';
+      const MODE = 'site';
+      const WORKS = [
+        { id: 'aurelio', group: 'featured', poster: 'media/posters/aurelio-door.webp', title: 'Aurelio', client: 'Aurelio', kind: 'Website film', src: 'media/aurelio/index.m3u8', hls: true, mp4c: 'media/compact/aurelio.mp4', w: 1920, h: 1080, fps: 30, dur: 200.83 },
+        { id: 'aaryan-yt', group: 'monitor', title: 'YouTube Creator Edit', client: 'Creator channel', kind: 'YouTube video', src: 'media/aaryan-yt/index.m3u8', hls: true, mp4c: 'media/compact/aaryan-yt.mp4', w: 3840, h: 2160, fps: 24, dur: 47.29 },
+        { id: 'atf', group: 'long', title: 'ATF Brand Film', client: 'ATF', kind: 'Corporate film', src: 'media/atf/index.m3u8', hls: true, mp4c: 'media/compact/atf.mp4', w: 1920, h: 1080, fps: 59.94, dur: 155.46 },
+        { id: 'supergas', group: 'long', title: 'Supergas Care App', client: 'Supergas', kind: 'App explainer', src: 'media/supergas/index.m3u8', hls: true, mp4c: 'media/compact/supergas.mp4', w: 3840, h: 2160, fps: 50, dur: 138.12 },
+        { id: 'nivara', group: 'long', title: 'Nivara Jewellery', client: 'Nivara', kind: 'Product spot', src: 'media/nivara.mp4', w: 1920, h: 1080, fps: 59.94, dur: 12.95 },
+
+        { id: 'ayouthveda-bb', group: 'reels', cat: 'ugc', title: 'BB Shield & Shine', client: 'Ayouthveda', kind: 'UGC ad', src: 'media/ayouthveda-bb.mp4', w: 1080, h: 1920, fps: 59.94, dur: 59.19 },
+        { id: 'benz-chair', group: 'reels', cat: 'ugc', title: 'Benz Chair', client: 'Benz', kind: 'Product UGC', src: 'media/benz-chair.mp4', w: 1080, h: 1920, fps: 59.94, dur: 44.34 },
+        { id: 'manan', group: 'reels', cat: 'talk', title: '100 Days of Content', client: 'Manan', kind: 'Talking head', src: 'media/manan.mp4', w: 1080, h: 1920, fps: 59.94, dur: 51.45 },
+        { id: 'zerotouch', group: 'reels', cat: 'motion', title: 'ZT Bolt Smart Lock', client: 'Zerotouch', kind: 'Motion graphics', src: 'media/zerotouch.mp4', w: 1080, h: 1920, fps: 59.94, dur: 24.02 },
+        { id: 'directors-chair', group: 'reels', cat: 'ugc', title: "Director's Chair", client: 'Executive chairs', kind: 'Product ad', src: 'media/directors-chair.mp4', w: 1080, h: 1920, fps: 59.94, dur: 48.05 },
+        { id: 'real-estate', group: 'reels', cat: 'talk', title: 'Noida Walkthrough', client: 'Real estate', kind: 'Presenter reel', src: 'media/real-estate.mp4', w: 1080, h: 1920, fps: 59.94, dur: 54.92 },
+        { id: 'paperverify-1', group: 'reels', cat: 'motion', title: 'Before You Invest', client: 'Paperverify', kind: 'Explainer ad', src: 'media/paperverify-1.mp4', w: 1080, h: 1920, fps: 59.94, dur: 44.68 },
+        { id: 'ayouthveda-glow', group: 'reels', cat: 'ugc', title: 'Everyday Glow', client: 'Ayouthveda', kind: 'UGC ad', src: 'media/ayouthveda-glow.mp4', w: 1080, h: 1920, fps: 59.94, dur: 71.64 },
+        { id: 'lsm-book', group: 'reels', cat: 'talk', title: 'Luxury Sales Machine', client: 'Benzoville', kind: 'Book promo', src: 'media/lsm-book.mp4', w: 1080, h: 1920, fps: 50, dur: 14.6 },
+        { id: 'quid-money', group: 'reels', cat: 'motion', title: 'Kisi Se Kam Nahi', client: 'Quid', kind: 'Brand ad', src: 'media/quid-money.mp4', w: 1080, h: 1920, fps: 59.94, dur: 46.65 },
+        { id: 'paperverify-2', group: 'reels', cat: 'motion', title: '1 Crore Ka Nuksaan', client: 'Paperverify', kind: 'Performance ad', src: 'media/paperverify-2.mp4', w: 1080, h: 1920, fps: 59.94, dur: 42.04 },
+
+        { id: 'ai-superg', group: 'ai', title: 'Meet Super-G', client: 'Supergas', kind: 'AI mascot film', src: 'media/ai-superg.mp4', w: 1080, h: 1920, fps: 24, dur: 27.96 },
+        { id: 'gev-finance', group: 'ai', title: 'One City, One Partner', client: 'GEV', kind: 'AI story ad', src: 'media/gev-finance.mp4', w: 1080, h: 1920, fps: 50, dur: 33.64 },
+        { id: 'gev-teaser', group: 'ai', title: 'Apka Shahar, Apka Business', client: 'GEV', kind: 'AI teaser', src: 'media/gev-teaser.mp4', w: 1080, h: 1920, fps: 50, dur: 23.8 },
+        { id: 'ai-parampara', group: 'ai', title: 'In Ethics We Believe', client: 'Parampara Group', kind: 'AI brand film', src: 'media/ai-parampara.mp4', w: 1080, h: 1920, fps: 29.97, dur: 23.06 },
+        { id: 'ai-makhana', group: 'ai', title: "Bappa's Makhana", client: 'Makhana', kind: 'AI festive ad', src: 'media/ai-makhana.mp4', w: 1080, h: 1920, fps: 24, dur: 19.79 }
+      ];
+      WORKS.forEach(w => {
+        w.poster = MEDIA_BASE + (w.poster || ('media/posters/' + w.id + '.webp'));
+        if (MODE === 'artifact' && w.mp4c) { w.src = w.mp4c; w.hls = false; }
+        w.src = MEDIA_BASE + w.src;
+      });
+      const byId = Object.fromEntries(WORKS.map(w => [w.id, w]));
+      const CATS = { ugc: 'UGC & Product', talk: 'Talking Head', motion: 'Motion & Explainer' };
+
+      const $ = (s, r = document) => r.querySelector(s);
+      const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+      const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+      const pad = n => String(n).padStart(2, '0');
+      const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+      const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+      function tc(s, fps) { fps = Math.round(fps || 25); s = Math.max(0, s || 0); const t = Math.floor(s); const f = Math.min(fps - 1, Math.floor((s - t) * fps)); return pad(Math.floor(t / 3600)) + ':' + pad(Math.floor(t / 60) % 60) + ':' + pad(t % 60) + ':' + pad(f); }
+      function mmss(s) { s = Math.floor(s); return pad(Math.floor(s / 60)) + ':' + pad(s % 60); }
+      const isWide = w => w.w > w.h;
+
+      const ICON = {
+        play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" fill="currentColor"/></svg>',
+        pause: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1.2" fill="currentColor"/><rect x="14" y="5" width="4" height="14" rx="1.2" fill="currentColor"/></svg>',
+        replay: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4.5h4.5"/></svg>',
+        vol: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor" stroke="none"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>',
+        muted: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor" stroke="none"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg>',
+        fs: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>',
+        arrow: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
+      };
+
+      /* ---------- streaming: HLS loaded on first play ---------- */
+      let hlsLoad = null;
+      function loadHls() {
+        if (window.Hls) return Promise.resolve(window.Hls);
+        if (!hlsLoad) hlsLoad = new Promise((res, rej) => {
+          const s = document.createElement('script');
+          s.src = 'https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.20/hls.min.js';
+          s.onload = () => res(window.Hls);
+          s.onerror = () => { hlsLoad = null; rej(new Error('hls.js did not load')); };
+          document.head.appendChild(s);
+        });
+        return hlsLoad;
+      }
+      async function attachStream(video, src) {
+        let Hls = null;
+        try { Hls = await loadHls(); } catch (e) { /* fall back to native HLS below */ }
+        if (Hls && Hls.isSupported()) {
+          const hls = new Hls({ maxBufferLength: 30, backBufferLength: 60 });
+          video._hls = hls;
+          await new Promise((resolve, reject) => {
+            let recovered = false;
+            hls.on(Hls.Events.MANIFEST_PARSED, () => resolve());
+            hls.on(Hls.Events.ERROR, (_, d) => {
+              if (!d.fatal) return;
+              if (d.type === Hls.ErrorTypes.MEDIA_ERROR && !recovered) { recovered = true; hls.recoverMediaError(); }
+              else if (d.type === Hls.ErrorTypes.NETWORK_ERROR && !recovered) { recovered = true; hls.startLoad(); }
+              else { reject(new Error(d.details)); video.dispatchEvent(new Event('streamerror')); }
+            });
+            hls.loadSource(src);
+            hls.attachMedia(video);
+          });
+        } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
+          video.src = src;
+        } else {
+          throw new Error('This browser cannot stream HLS');
+        }
+      }
+
+      /* ---------- player ---------- */
+      const players = new Set();
+      let previewCard = null;
+      function stopPreview() { if (!previewCard) return; $('video', previewCard).pause(); previewCard.classList.remove('is-prev'); previewCard = null; }
+      function pauseOthers(except) { players.forEach(p => { if (p !== except) p.pause(); }); stopPreview(); }
+
+      class Player {
+        constructor(host, w, opts = {}) {
+          this.host = host; this.w = w; this.ready = null; this.raf = 0;
+          host.classList.add('player', isWide(w) ? 'is-wide' : 'is-tall', 'is-paused');
+          const label = opts.label === true;
+          host.innerHTML =
+            '<video playsinline preload="none"></video>' +
+            '<div class="p-spin" aria-hidden="true"></div>' +
+            '<button class="p-cover" type="button" aria-label="Play ' + esc(w.title) + ', ' + mmss(w.dur) + '" style="background-image:url(\'' + w.poster + '\')">' +
+              (label
+                ? '<span class="p-row"><span class="p-big">' + ICON.play + '</span><span class="p-label"><b>' + esc(w.title) + '</b><span>' + esc(w.kind) + ' · ' + mmss(w.dur) + '</span></span></span>'
+                : '<span class="p-big">' + ICON.play + '</span>') +
+            '</button>' +
+            '<div class="p-bar">' +
+              '<button class="p-btn p-play" type="button" aria-label="Play">' + ICON.play + '</button>' +
+              '<span class="p-tc"><span class="p-cur">' + tc(0, w.fps) + '</span><span class="p-sep"> / </span><span class="p-dur">' + tc(w.dur, w.fps) + '</span></span>' +
+              '<div class="p-scrub" role="slider" tabindex="0" aria-label="Seek" aria-valuemin="0" aria-valuemax="' + Math.round(w.dur) + '" aria-valuenow="0"><div class="p-track"><div class="p-buf"></div><div class="p-fill"></div></div><div class="p-knob"></div></div>' +
+              '<button class="p-btn p-mute" type="button" aria-label="Mute">' + ICON.vol + '</button>' +
+              '<button class="p-btn p-fs" type="button" aria-label="Full screen">' + ICON.fs + '</button>' +
+            '</div>' +
+            '<p class="p-err" hidden></p>';
+          const v = this.v = $('video', host);
+          this.cover = $('.p-cover', host); this.big = $('.p-big', host); this.btn = $('.p-play', host);
+          this.cur = $('.p-cur', host); this.fill = $('.p-fill', host); this.buf = $('.p-buf', host);
+          this.knob = $('.p-knob', host); this.sc = $('.p-scrub', host); this.muteBtn = $('.p-mute', host); this.err = $('.p-err', host);
+          players.add(this);
+
+          this.cover.addEventListener('click', () => this.play());
+          this.btn.addEventListener('click', () => this.toggle());
+          v.addEventListener('click', () => { if (!fine && !host.classList.contains('show-bar')) { this.poke(); return; } this.toggle(); });
+          v.addEventListener('play', () => { host.classList.add('is-started'); host.classList.remove('is-paused'); this.btn.innerHTML = ICON.pause; this.btn.setAttribute('aria-label', 'Pause'); this.loop(); });
+          v.addEventListener('pause', () => { host.classList.add('is-paused'); this.btn.innerHTML = ICON.play; this.btn.setAttribute('aria-label', 'Play'); });
+          v.addEventListener('waiting', () => host.classList.add('is-buffering'));
+          ['playing', 'canplay', 'seeked', 'pause', 'ended'].forEach(e => v.addEventListener(e, () => host.classList.remove('is-buffering')));
+          v.addEventListener('progress', () => this.drawBuf());
+          v.addEventListener('timeupdate', () => { if (v.paused) this.draw(); this.drawBuf(); });
+          v.addEventListener('ended', () => { host.classList.remove('is-started'); this.big.innerHTML = ICON.replay; });
+          v.addEventListener('volumechange', () => { this.muteBtn.innerHTML = v.muted ? ICON.muted : ICON.vol; this.muteBtn.setAttribute('aria-label', v.muted ? 'Unmute' : 'Mute'); });
+          v.addEventListener('error', () => { if (v.getAttribute('src') || v._hls) this.fail(); });
+          v.addEventListener('streamerror', () => this.fail());
+          this.muteBtn.addEventListener('click', () => { v.muted = !v.muted; });
+          $('.p-fs', host).addEventListener('click', () => this.fullscreen());
+
+          const seek = e => { const r = this.sc.getBoundingClientRect(); const p = clamp((e.clientX - r.left) / r.width, 0, 1); const d = v.duration || w.dur; v.currentTime = p * d; this.draw(p * d); };
+          this.sc.addEventListener('pointerdown', e => { e.preventDefault(); this.sc.setPointerCapture(e.pointerId); this.sc.classList.add('is-drag'); seek(e); });
+          this.sc.addEventListener('pointermove', e => { if (this.sc.classList.contains('is-drag')) seek(e); });
+          const end = () => this.sc.classList.remove('is-drag');
+          this.sc.addEventListener('pointerup', end); this.sc.addEventListener('pointercancel', end);
+          this.sc.addEventListener('keydown', e => {
+            const d = v.duration || w.dur; let t = v.currentTime;
+            if (e.key === 'ArrowRight') t += e.shiftKey ? 1 / Math.round(w.fps) : 5;
+            else if (e.key === 'ArrowLeft') t -= e.shiftKey ? 1 / Math.round(w.fps) : 5;
+            else if (e.key === 'Home') t = 0;
+            else if (e.key === 'End') t = d - .05;
+            else return;
+            e.preventDefault(); e.stopPropagation(); v.currentTime = clamp(t, 0, d); this.draw(v.currentTime);
+          });
+          host.addEventListener('pointermove', () => this.poke());
+        }
+        poke() { this.host.classList.add('show-bar'); clearTimeout(this.pokeT); this.pokeT = setTimeout(() => this.host.classList.remove('show-bar'), 2600); }
+        draw(t) {
+          if (t === undefined) t = this.v.currentTime;
+          const d = this.v.duration || this.w.dur; const p = d ? clamp(t / d, 0, 1) : 0;
+          this.fill.style.transform = 'scaleX(' + p + ')'; this.knob.style.left = (p * 100) + '%';
+          this.cur.textContent = tc(t, this.w.fps);
+          this.sc.setAttribute('aria-valuenow', Math.round(t));
+          this.sc.setAttribute('aria-valuetext', Math.round(t) + ' of ' + Math.round(d) + ' seconds');
+        }
+        drawBuf() {
+          const v = this.v, d = v.duration; if (!d || !v.buffered.length) return;
+          let end = 0; for (let i = 0; i < v.buffered.length; i++) if (v.buffered.start(i) <= v.currentTime + 1) end = Math.max(end, v.buffered.end(i));
+          this.buf.style.transform = 'scaleX(' + clamp(end / d, 0, 1) + ')';
+        }
+        loop() { if (this.raf) return; const step = () => { this.draw(); this.raf = this.v.paused ? 0 : requestAnimationFrame(step); }; this.raf = requestAnimationFrame(step); }
+        play() {
+          pauseOthers(this);
+          this.err.hidden = true;
+          this.big.innerHTML = ICON.play;
+          const v = this.v;
+          if (!this.w.hls) {
+            if (!v.getAttribute('src')) v.src = this.w.src;
+            return this.go(v.play());
+          }
+          this.host.classList.add('is-buffering');
+          if (!this.ready) this.ready = attachStream(v, this.w.src);
+          return this.ready.then(() => this.go(v.play()), () => { this.ready = null; this.fail(); });
+        }
+        go(p) {
+          return Promise.resolve(p).catch(e => {
+            if (e && e.name === 'NotAllowedError' && !this.v.muted) { this.v.muted = true; return this.v.play().catch(() => this.host.classList.remove('is-buffering')); }
+            if (e && e.name === 'AbortError') return;
+            this.fail();
+          });
+        }
+        fail() {
+          this.host.classList.remove('is-buffering');
+          this.err.textContent = "This clip didn't load. Check your connection, then press play again.";
+          this.err.hidden = false;
+          if (this.v._hls) { this.v._hls.destroy(); this.v._hls = null; }
+          this.ready = null;
+        }
+        pause() { if (!this.v.paused) this.v.pause(); }
+        toggle() { if (this.v.paused) this.play(); else this.pause(); }
+        fullscreen() {
+          if (document.fullscreenElement) { document.exitFullscreen().catch(() => {}); return; }
+          const v = this.v;
+          const req = this.host.requestFullscreen ? this.host.requestFullscreen() : Promise.reject(new Error('no fullscreen'));
+          req.catch(() => { if (v.webkitEnterFullscreen) { try { v.webkitEnterFullscreen(); } catch (e) {} } });
+        }
+        destroy() {
+          this.pause(); cancelAnimationFrame(this.raf); clearTimeout(this.pokeT);
+          if (this.v._hls) { this.v._hls.destroy(); this.v._hls = null; }
+          this.v.removeAttribute('src'); try { this.v.load(); } catch (e) {}
+          players.delete(this);
+        }
+      }
+
+      /* ---------- lightbox ---------- */
+      const lb = $('#lb'), lbPanel = $('#lb-panel'), lbMedia = $('#lb-media');
+      let lbPlayer = null, lbList = [], lbIdx = 0, lbReturn = null;
+      function visibleReels() { return $$('.reel[data-id]').filter(r => !r.hidden).map(r => r.dataset.id); }
+      function listFor(w) {
+        if (w.group === 'reels') { const vis = visibleReels(); return vis.includes(w.id) ? vis : WORKS.filter(x => x.group === 'reels').map(x => x.id); }
+        if (w.group === 'long' || w.group === 'monitor') return WORKS.filter(x => x.group === 'long' || x.group === 'monitor').map(x => x.id);
+        return WORKS.filter(x => x.group === w.group).map(x => x.id);
+      }
+      function openWork(id, list) {
+        const w = byId[id]; if (!w) return;
+        pauseOthers(null);
+        lbList = (list && list.includes(id)) ? list : listFor(w);
+        lbIdx = Math.max(0, lbList.indexOf(id));
+        if (lb.hidden) lbReturn = document.activeElement;
+        lb.hidden = false;
+        document.documentElement.classList.add('lb-open');
+        renderLb();
+        $('.lb-close', lb).focus({ preventScroll: true });
+      }
+      function renderLb() {
+        if (lbPlayer) { lbPlayer.destroy(); lbPlayer = null; }
+        const w = byId[lbList[lbIdx]];
+        lbPanel.classList.toggle('is-wide', isWide(w));
+        lbMedia.className = 'lb-media ' + (isWide(w) ? 'wide' : 'tall');
+        lbMedia.innerHTML = '';
+        const host = document.createElement('div'); lbMedia.appendChild(host);
+        lbPlayer = new Player(host, w);
+        $('#lb-title').textContent = w.title;
+        $('#lb-sub').textContent = w.client + ' · ' + w.kind + ' · ' + mmss(w.dur);
+        $('#lb-count').textContent = pad(lbIdx + 1) + ' / ' + pad(lbList.length);
+        $('#lb-prev').disabled = $('#lb-next').disabled = lbList.length < 2;
+        lbPlayer.play();
+      }
+      function stepLb(d) { if (lbList.length < 2) return; lbIdx = (lbIdx + d + lbList.length) % lbList.length; renderLb(); }
+      function closeLb() {
+        if (lb.hidden) return;
+        if (lbPlayer) { lbPlayer.destroy(); lbPlayer = null; }
+        lbMedia.innerHTML = '';
+        lb.hidden = true;
+        document.documentElement.classList.remove('lb-open');
+        if (lbReturn && lbReturn.focus) lbReturn.focus({ preventScroll: true });
+      }
+      $$('[data-close]', lb).forEach(el => el.addEventListener('click', closeLb));
+      $('#lb-prev').addEventListener('click', () => stepLb(-1));
+      $('#lb-next').addEventListener('click', () => stepLb(1));
+      document.addEventListener('keydown', e => {
+        if (lb.hidden) return;
+        if (e.key === 'Escape') { e.preventDefault(); closeLb(); return; }
+        const inScrub = e.target.classList && e.target.classList.contains('p-scrub');
+        if (e.key === 'ArrowRight' && !inScrub) { e.preventDefault(); stepLb(1); }
+        else if (e.key === 'ArrowLeft' && !inScrub) { e.preventDefault(); stepLb(-1); }
+        else if (e.key === ' ' && e.target.tagName !== 'BUTTON' && lbPlayer) { e.preventDefault(); lbPlayer.toggle(); }
+        else if (e.key === 'Tab') {
+          const f = $$('button:not([disabled]),[tabindex="0"]', lb).filter(el => el.offsetParent !== null || el.classList.contains('lb-close'));
+          if (!f.length) return;
+          const first = f[0], last = f[f.length - 1];
+          if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+          else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        }
+      });
+
+      /* ---------- sections ---------- */
+      new Player($('#featured-player'), byId['aurelio']);
+      new Player($('#monitor-player'), byId['aaryan-yt']);
+
+      const card = w =>
+        '<button class="card" type="button" data-id="' + w.id + '" aria-label="Play ' + esc(w.title) + ', ' + mmss(w.dur) + '">' +
+          '<span class="thumb"><img src="' + w.poster + '" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="hov"><span class="play-dot">' + ICON.play + '</span></span></span>' +
+          '<span class="info"><span class="ct">' + esc(w.title) + '</span><span class="cm">' + esc(w.kind) + ' · ' + mmss(w.dur) + '</span></span>' +
+        '</button>';
+      $('#wide-grid').innerHTML = WORKS.filter(w => w.group === 'long').map(card).join('');
+      $$('#wide-grid .card').forEach(c => c.addEventListener('click', () => openWork(c.dataset.id)));
+
+      // reels
+      const reels = WORKS.filter(w => w.group === 'reels');
+      $('#filters').innerHTML = '<button class="chip" type="button" data-f="all" aria-pressed="true">All</button>' +
+        Object.keys(CATS).map(k => '<button class="chip" type="button" data-f="' + k + '" aria-pressed="false">' + CATS[k] + '</button>').join('');
+      $('#reel-grid').innerHTML = reels.map(w =>
+        '<button class="reel" type="button" data-id="' + w.id + '" data-cat="' + w.cat + '" aria-label="Play ' + esc(w.title) + ', ' + esc(w.client) + ', ' + mmss(w.dur) + '">' +
+          '<img src="' + w.poster + '" alt="" loading="lazy" decoding="async" width="540" height="960">' +
+          '<video muted loop playsinline preload="none"></video>' +
+          '<span class="dur">' + mmss(w.dur) + '</span>' +
+          '<span class="hov"><span class="play-dot">' + ICON.play + '</span></span>' +
+          '<span class="meta2"><span class="rt">' + esc(w.title) + '</span><span class="rc">' + esc(w.client) + '</span></span>' +
+          '<span class="bar"></span>' +
+        '</button>').join('') +
+        '<a class="reel reel-cta" href="#contact" id="reel-cta"><span class="big">Your brand, <em>next.</em></span><span class="go">Start a project ' + ICON.arrow + '</span></a>';
+      $$('.chip').forEach(c => c.addEventListener('click', () => {
+        const f = c.dataset.f;
+        $$('.chip').forEach(x => x.setAttribute('aria-pressed', String(x === c)));
+        $$('.reel[data-id]').forEach(r => { r.hidden = !(f === 'all' || r.dataset.cat === f); });
+        $('#reel-cta').hidden = f !== 'all';
+      }));
+      $$('.reel[data-id]').forEach(el => {
+        const w = byId[el.dataset.id], v = $('video', el), bar = $('.bar', el);
+        el.addEventListener('click', () => openWork(w.id));
+        if (!fine) return;
+        v.addEventListener('timeupdate', () => { if (v.duration) bar.style.transform = 'scaleX(' + (v.currentTime / v.duration) + ')'; });
+        el.addEventListener('pointerenter', () => {
+          if ([...players].some(p => !p.v.paused && !p.v.muted)) return;
+          stopPreview();
+          if (!v.getAttribute('src')) v.src = w.src;
+          previewCard = el;
+          v.play().then(() => { if (previewCard === el) el.classList.add('is-prev'); }).catch(() => {});
+        });
+        el.addEventListener('pointerleave', () => { if (previewCard === el) stopPreview(); bar.style.transform = 'scaleX(0)'; });
+      });
+
+      // AI films
+      const ai = WORKS.filter(w => w.group === 'ai');
+      const mid = (ai.length - 1) / 2;
+      $('#ai-stage').innerHTML = ai.map((w, i) => '<div class="phone" style="--o:' + (i - mid) + ';--a:' + Math.abs(i - mid) + '"><div class="phone-body"><div id="ai-player-' + i + '"></div></div><div class="cap"><b>' + esc(w.title) + '</b><span>' + esc(w.client) + ' · ' + mmss(w.dur) + '</span></div></div>').join('');
+      ai.forEach((w, i) => new Player($('#ai-player-' + i), w));
+
+      // tools marquee
+      const TOOLS = [['Pr', 'Premiere Pro', '#00005b', '#9999ff'], ['Ae', 'After Effects', '#00005b', '#b4a7ff'], ['Ai', 'Illustrator', '#330000', '#ff9a00'], ['Ps', 'Photoshop', '#001e36', '#31a8ff'], ['AI', 'AI Tools', '#16151d', '#cdb8ff']];
+      const set = TOOLS.map(([a, n, b, f]) => '<span class="logo"><span class="ic" style="--b:' + b + ';--f:' + f + '">' + a + '</span>' + n + '</span>').join('');
+      $('#track').innerHTML = set + set + set + set;
+      $$('.logo', $('#track')).forEach((el, i) => { if (i >= TOOLS.length) el.setAttribute('aria-hidden', 'true'); });
+
+      /* ---------- scroll: hero copy, nav ---------- */
+      const heroEl = $('#top'), heroCopy = $('#hero-copy'), heroSide = $('#hero-side'), heroCue = $('#hero-cue');
+      const nav = $('#nav'), head = $('#playhead');
+      window.heroProgress = 0;
+      let ticking = false;
+      function onScroll() {
+        ticking = false;
+        const max = document.documentElement.scrollHeight - innerHeight;
+        head.style.transform = 'scaleX(' + (max > 0 ? clamp(scrollY / max, 0, 1) : 0) + ')';
+        const hr = heroEl.getBoundingClientRect();
+        const span = heroEl.offsetHeight - innerHeight;
+        const p = span > 0 ? clamp(-hr.top / span, 0, 1) : 0;
+        window.heroProgress = p;
+        const fade = clamp(1 - p / 0.32, 0, 1);
+        heroCopy.style.opacity = fade; heroCopy.style.transform = 'translateY(' + (-(1 - fade) * 40) + 'px)';
+        heroSide.style.opacity = fade; heroCue.style.opacity = clamp(1 - p / 0.08, 0, 1);
+        nav.classList.toggle('is-solid', hr.bottom < 90);
+      }
+      addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+      addEventListener('resize', onScroll);
+      onScroll();
+
+      const navLinks = $$('.links a');
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(en => { if (en.isIntersecting) navLinks.forEach(a => a.classList.toggle('is-on', a.getAttribute('href') === '#' + en.target.id)); });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      ['work', 'reels', 'ai', 'about'].forEach(id => io.observe(document.getElementById(id)));
+
+      $$('[data-copy]').forEach(b => b.addEventListener('click', () => {
+        const tag = $('span', b), label = tag.textContent;
+        const done = t => { tag.textContent = t; setTimeout(() => { tag.textContent = label; }, 1800); };
+        const select = () => { const el = document.getElementById(b.dataset.target); const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); done('Press Ctrl+C'); };
+        try { navigator.clipboard.writeText(b.dataset.copy).then(() => done('Copied'), select); } catch (e) { select(); }
+      }));
+
+      window.PORTFOLIO = { WORKS, openWork, pauseOthers };
+      setTimeout(() => { if (!window.__stageReady) $('#hero-pin').classList.add('no-3d'); }, 9000);
+    })();
+  </script>
+
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+  <script type="module">
+    import * as THREE from 'three';
+    import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+    import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+    import { RectAreaLightUniformsLib } from 'three/addons/lights/RectAreaLightUniformsLib.js';
+
+    const MEDIA_BASE = 'https://aaryan-rana-portfolio.pages.dev/';
+    const hero = document.getElementById('top');
+    const pin = document.getElementById('hero-pin');
+    const canvas = document.getElementById('scene');
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const coarse = matchMedia('(pointer: coarse)').matches;
+    const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+    const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
+    renderer.setClearColor(0x050507, 1);
+    renderer.setPixelRatio(Math.min(devicePixelRatio, coarse ? 1.35 : 1.75));
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.05;
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    RectAreaLightUniformsLib.init();
+
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.Fog(0x050507, 3.4, 8.5);
+    const pmrem = new THREE.PMREMGenerator(renderer);
+    scene.environment = pmrem.fromScene(new RoomEnvironment(renderer), 0.04).texture;
+    const camera = new THREE.PerspectiveCamera(30, 1, 0.05, 40);
+
+    const tl = new THREE.TextureLoader();
+    const srgb = t => { t.colorSpace = THREE.SRGBColorSpace; return t; };
+    function radial(stops, size = 256) {
+      const c = document.createElement('canvas'); c.width = c.height = size; const g = c.getContext('2d');
+      const gr = g.createRadialGradient(size / 2, size / 2, 0, size / 2, size / 2, size / 2); stops.forEach(([o, col]) => gr.addColorStop(o, col));
+      g.fillStyle = gr; g.fillRect(0, 0, size, size); return srgb(new THREE.CanvasTexture(c));
+    }
+    function woodTexture() {
+      const c = document.createElement('canvas'); c.width = 2048; c.height = 512; const g = c.getContext('2d');
+      g.fillStyle = '#231b1f'; g.fillRect(0, 0, c.width, c.height);
+      for (let i = 0; i < 420; i++) {
+        const y = Math.random() * c.height, a = 0.02 + Math.random() * 0.06, w = 0.6 + Math.random() * 2.2;
+        g.strokeStyle = Math.random() < .5 ? 'rgba(0,0,0,' + a * 1.6 + ')' : 'rgba(120,96,104,' + a + ')';
+        g.lineWidth = w; g.beginPath();
+        const amp = 2 + Math.random() * 7, f = 0.002 + Math.random() * 0.004, ph = Math.random() * 6;
+        for (let x = 0; x <= c.width; x += 16) { const yy = y + Math.sin(x * f + ph) * amp; x ? g.lineTo(x, yy) : g.moveTo(x, yy); }
+        g.stroke();
+      }
+      const t = srgb(new THREE.CanvasTexture(c)); t.anisotropy = 8; return t;
+    }
+
+    // ---------- materials ----------
+    const M = {
+      desk: new THREE.MeshPhysicalMaterial({ color: 0x3b2f33, map: woodTexture(), roughness: 0.5, clearcoat: 0.35, clearcoatRoughness: 0.35, envMapIntensity: 0.12 }),
+      wall: new THREE.MeshStandardMaterial({ color: 0x0d0d11, roughness: 0.96, envMapIntensity: 0.02 }),
+      alu: new THREE.MeshStandardMaterial({ color: 0x33333a, roughness: 0.3, metalness: 0.9, envMapIntensity: 0.7 }),
+      black: new THREE.MeshStandardMaterial({ color: 0x0a0a0d, roughness: 0.4, metalness: 0.25, envMapIntensity: 0.45 }),
+      key: new THREE.MeshStandardMaterial({ color: 0x19191e, roughness: 0.6, metalness: 0.05, envMapIntensity: 0.3 }),
+      felt: new THREE.MeshStandardMaterial({ color: 0x111015, roughness: 1, envMapIntensity: 0.05 }),
+      ceramic: new THREE.MeshPhysicalMaterial({ color: 0xb9b6be, roughness: 0.22, clearcoat: 1, envMapIntensity: 0.5 }),
+      coffee: new THREE.MeshStandardMaterial({ color: 0x1d120c, roughness: 0.15, envMapIntensity: 0.6 })
+    };
+    const add = (geo, mat, x, y, z, parent = scene, shadow = true) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); m.castShadow = shadow; m.receiveShadow = true; parent.add(m); return m; };
+    const shadowBlob = radial([[0, 'rgba(0,0,0,0.85)'], [0.55, 'rgba(0,0,0,0.35)'], [1, 'rgba(0,0,0,0)']], 128);
+    const contact = (w, d, x, z, o = 0.6) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, d), new THREE.MeshBasicMaterial({ map: shadowBlob, transparent: true, depthWrite: false, opacity: o })); m.rotation.x = -Math.PI / 2; m.position.set(x, 0.0012, z); scene.add(m); };
+
+    // ---------- room ----------
+    add(new THREE.PlaneGeometry(12, 6), M.wall, 0, 1.6, -0.95, scene, false);
+    add(new RoundedBoxGeometry(2.9, 0.06, 1.2, 4, 0.014), M.desk, 0, -0.03, 0.05, scene, false);
+    add(new THREE.BoxGeometry(0.05, 0.9, 1.0), M.black, -1.3, -0.5, 0.05);
+    add(new THREE.BoxGeometry(0.05, 0.9, 1.0), M.black, 1.3, -0.5, 0.05);
+
+    // ---------- monitor ----------
+    const SW = 1.12, SH = 0.63;
+    const mon = new THREE.Group(); mon.position.set(0, 0, -0.3); scene.add(mon);
+    const panel = new THREE.Group(); panel.position.set(0, 0.2 + SH / 2, 0); panel.rotation.x = -0.05; mon.add(panel);
+    add(new RoundedBoxGeometry(SW + 0.028, SH + 0.028, 0.026, 4, 0.008), M.black, 0, 0, 0, panel);
+    add(new RoundedBoxGeometry(SW * 0.62, SH * 0.6, 0.05, 4, 0.02), M.alu, 0, -0.02, -0.03, panel);
+    const screenMat = new THREE.MeshBasicMaterial({ color: 0xe8e8e8, toneMapped: false });
+    const screen = new THREE.Mesh(new THREE.PlaneGeometry(SW, SH), screenMat); screen.position.z = 0.0135; panel.add(screen);
+    const glass = new THREE.Mesh(new THREE.PlaneGeometry(SW, SH), new THREE.MeshStandardMaterial({ color: 0x000000, roughness: 0.06, metalness: 1, transparent: true, opacity: 0.1, envMapIntensity: 1.2 })); glass.position.z = 0.0142; panel.add(glass);
+    const led = new THREE.Mesh(new THREE.CircleGeometry(0.0022, 12), new THREE.MeshBasicMaterial({ color: 0xffffff, toneMapped: false })); led.position.set(0, -SH / 2 - 0.007, 0.0136); panel.add(led);
+    add(new RoundedBoxGeometry(0.07, 0.36, 0.024, 3, 0.008), M.alu, 0, 0.19, -0.07, mon);
+    add(new RoundedBoxGeometry(0.34, 0.012, 0.22, 3, 0.005), M.alu, 0, 0.006, -0.04, mon);
+    contact(0.6, 0.42, 0, -0.33, 0.7);
+
+    // screen light on the desk, bias light on the wall
+    const screenLight = new THREE.RectAreaLight(0xdfe3ff, 6, SW, SH);
+    screenLight.position.set(0, 0.2 + SH / 2, -0.28); screenLight.lookAt(0, 0.1, 0.9); scene.add(screenLight);
+    const bias = new THREE.RectAreaLight(0xbfb8ff, 5, 1.0, 0.25);
+    bias.position.set(0, 0.62, -0.36); bias.lookAt(0, 0.9, -0.95); scene.add(bias);
+    const biasGlow = new THREE.Mesh(new THREE.PlaneGeometry(3.2, 1.9), new THREE.MeshBasicMaterial({ map: radial([[0, 'rgba(170,160,255,0.3)'], [0.4, 'rgba(110,100,220,0.11)'], [1, 'rgba(0,0,0,0)']]), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false }));
+    biasGlow.position.set(0, 0.62, -0.94); scene.add(biasGlow);
+
+    // ---------- keyboard, mouse, mat ----------
+    add(new RoundedBoxGeometry(1.02, 0.003, 0.4, 2, 0.0015), M.felt, 0.08, 0.0015, 0.24, scene, false);
+    const kb = new THREE.Group(); kb.position.set(-0.04, 0, 0.24); kb.rotation.y = 0.02; scene.add(kb);
+    add(new RoundedBoxGeometry(0.46, 0.022, 0.155, 3, 0.006), M.black, 0, 0.014, 0, kb);
+    const keyGeo = new RoundedBoxGeometry(0.0232, 0.011, 0.0232, 2, 0.0035);
+    const keys = new THREE.InstancedMesh(keyGeo, M.key, 5 * 15 + 1); keys.castShadow = true; keys.receiveShadow = true;
+    const mtx = new THREE.Matrix4(); let ki = 0;
+    for (let r = 0; r < 5; r++) for (let c = 0; c < 15; c++) {
+      if (r === 4 && c > 3 && c < 11) continue;
+      mtx.makeTranslation(-0.1925 + c * 0.0275, 0.029, -0.055 + r * 0.0275); keys.setMatrixAt(ki++, mtx);
+    }
+    mtx.compose(new THREE.Vector3(0, 0.029, 0.055), new THREE.Quaternion(), new THREE.Vector3(7.8, 1, 1)); keys.setMatrixAt(ki++, mtx);
+    keys.count = ki; kb.add(keys);
+    const kbGlow = new THREE.Mesh(new THREE.PlaneGeometry(0.5, 0.2), new THREE.MeshBasicMaterial({ map: radial([[0, 'rgba(140,120,255,0.35)'], [1, 'rgba(0,0,0,0)']], 128), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false }));
+    kbGlow.rotation.x = -Math.PI / 2; kbGlow.position.set(0, 0.0035, 0); kbGlow.scale.set(1.1, 1, 1); kb.add(kbGlow);
+    contact(0.6, 0.26, -0.04, 0.25, 0.55);
+    const mouse = add(new THREE.SphereGeometry(1, 32, 18), M.black, 0.4, 0.014, 0.25); mouse.scale.set(0.031, 0.017, 0.054);
+    contact(0.12, 0.16, 0.4, 0.25, 0.6);
+
+    // ---------- phone on a stand, playing a reel ----------
+    const ph = new THREE.Group(); ph.position.set(0.8, 0, -0.02); ph.rotation.y = -0.42; scene.add(ph);
+    add(new RoundedBoxGeometry(0.09, 0.012, 0.075, 2, 0.004), M.alu, 0, 0.006, 0, ph);
+    const phTilt = new THREE.Group(); phTilt.position.set(0, 0.012, -0.012); phTilt.rotation.x = -0.26; ph.add(phTilt);
+    add(new RoundedBoxGeometry(0.08, 0.166, 0.009, 3, 0.01), M.black, 0, 0.083, 0, phTilt);
+    const phoneMat = new THREE.MeshBasicMaterial({ color: 0xe8e8e8, toneMapped: false });
+    const phoneScreen = new THREE.Mesh(new THREE.PlaneGeometry(0.072, 0.155), phoneMat); phoneScreen.position.set(0, 0.083, 0.0047); phTilt.add(phoneScreen);
+    contact(0.16, 0.14, 0.8, -0.02, 0.6);
+
+    // ---------- lamp + mug ----------
+    const lamp = new THREE.Group(); lamp.position.set(-1.0, 0, -0.28); scene.add(lamp);
+    add(new THREE.CylinderGeometry(0.075, 0.08, 0.018, 40), M.black, 0, 0.009, 0, lamp);
+    add(new THREE.CylinderGeometry(0.008, 0.008, 0.5, 16), M.alu, 0, 0.26, 0, lamp);
+    const arm = add(new THREE.CylinderGeometry(0.007, 0.007, 0.3, 16), M.alu, 0.15, 0.505, 0.02, lamp); arm.rotation.set(0, 0.12, Math.PI / 2);
+    const shadeMat = M.black.clone(); shadeMat.side = THREE.DoubleSide;
+    const shade = add(new THREE.ConeGeometry(0.06, 0.11, 40, 1, true), shadeMat, 0.3, 0.47, 0.04, lamp); shade.rotation.set(0.12, 0, -0.35);
+    const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.018, 16, 12), new THREE.MeshBasicMaterial({ color: 0xffe2b8, toneMapped: false })); bulb.position.set(0.295, 0.43, 0.045); lamp.add(bulb);
+    contact(0.22, 0.22, -1.0, -0.28, 0.7);
+    const spot = new THREE.SpotLight(0xffc592, 5, 3.2, 0.72, 0.85, 1.6);
+    spot.position.set(-0.7, 0.42, -0.24); spot.target.position.set(-0.4, 0, 0.18);
+    spot.castShadow = true; spot.shadow.mapSize.set(coarse ? 512 : 1024, coarse ? 512 : 1024); spot.shadow.bias = -0.0006; spot.shadow.radius = 5; spot.shadow.camera.near = 0.05;
+    scene.add(spot, spot.target);
+    const mug = new THREE.Group(); mug.position.set(0.66, 0, 0.3); mug.rotation.y = 2.4; scene.add(mug);
+    add(new THREE.CylinderGeometry(0.038, 0.034, 0.092, 40), M.ceramic, 0, 0.046, 0, mug);
+    const handle = add(new THREE.TorusGeometry(0.024, 0.006, 12, 28, Math.PI), M.ceramic, 0.038, 0.048, 0, mug); handle.rotation.z = -Math.PI / 2;
+    const cof = new THREE.Mesh(new THREE.CircleGeometry(0.033, 32), M.coffee); cof.rotation.x = -Math.PI / 2; cof.position.y = 0.085; mug.add(cof);
+    contact(0.12, 0.12, 0.66, 0.3, 0.7);
+
+    // ---------- light ----------
+    scene.add(new THREE.HemisphereLight(0x8f93b8, 0x050507, 0.18));
+    const rim = new THREE.DirectionalLight(0x9d8fff, 0.9); rim.position.set(-3, 2.6, -2.2); scene.add(rim);
+    const rim2 = new THREE.DirectionalLight(0x4aa8ff, 0.5); rim2.position.set(3.2, 2, -2); scene.add(rim2);
+
+    // dust in the air
+    const N = coarse ? 90 : 180, dust = new Float32Array(N * 3);
+    for (let i = 0; i < N; i++) { dust[i * 3] = (Math.random() - .5) * 2.8; dust[i * 3 + 1] = Math.random() * 1.3; dust[i * 3 + 2] = (Math.random() - .5) * 1.6; }
+    const dustGeo = new THREE.BufferGeometry(); dustGeo.setAttribute('position', new THREE.BufferAttribute(dust, 3));
+    const motes = new THREE.Points(dustGeo, new THREE.PointsMaterial({ size: 0.006, map: radial([[0, 'rgba(255,255,255,1)'], [1, 'rgba(0,0,0,0)']], 32), transparent: true, opacity: 0.55, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false }));
+    scene.add(motes);
+
+    // ---------- screens: poster first, then live video ----------
+    function liveScreen(mat, src, poster, crop) {
+      tl.load(poster, t => { srgb(t); if (crop) { t.repeat.set(crop, 1); t.offset.set((1 - crop) / 2, 0); } if (!mat.userData.live) { mat.map = t; mat.needsUpdate = true; } });
+      const v = document.createElement('video');
+      v.crossOrigin = 'anonymous';
+      v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.preload = 'auto'; v.src = src;
+      const vt = srgb(new THREE.VideoTexture(v)); if (crop) { vt.repeat.set(crop, 1); vt.offset.set((1 - crop) / 2, 0); }
+      v.addEventListener('playing', () => { if (!mat.userData.live) { mat.userData.live = true; mat.map = vt; mat.needsUpdate = true; mat.userData.liveFrames = 0; } });
+      return v;
+    }
+    const vids = [
+      liveScreen(screenMat, MEDIA_BASE + 'media/showreel.mp4?v=2', MEDIA_BASE + 'media/posters/showreel.webp?v=2'),
+      liveScreen(phoneMat, MEDIA_BASE + 'media/gev-teaser.mp4', MEDIA_BASE + 'media/posters/gev-teaser.webp', (0.072 / 0.155) / (9 / 16))
+    ];
+
+    // ---------- camera ----------
+    const wide = { pos: new THREE.Vector3(), look: new THREE.Vector3() }, close = { pos: new THREE.Vector3(), look: new THREE.Vector3() };
+    function frameShots() {
+      const w = pin.clientWidth, h = pin.clientHeight; if (!w || !h) return;
+      renderer.setSize(w, h, false);
+      const a = w / h; camera.aspect = a; camera.updateProjectionMatrix();
+      const ht = Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2);
+      const needW = a < 0.9 ? 1.22 : 2.35, needH = 1.18;
+      const d = Math.max(needH / (2 * ht), needW / (2 * ht * a));
+      const lookY = a < 0.9 ? 0.16 : 0.3;
+      wide.look.set(0, lookY, -0.12);
+      wide.pos.set(0, lookY + d * 0.2, -0.12 + d);
+      const c = new THREE.Vector3(); screen.getWorldPosition(c);
+      const n = new THREE.Vector3(0, 0, 1).applyQuaternion(panel.getWorldQuaternion(new THREE.Quaternion()));
+      const cover = a < 1 ? Math.max(SH / (2 * ht), SW / (2 * ht * a)) * 1.04 : Math.min(SH / (2 * ht), SW / (2 * ht * a)) * 0.97;
+      close.look.copy(c); close.pos.copy(c).addScaledVector(n, cover);
+    }
+    scene.updateMatrixWorld(true);
+
+    const ptr = { x: 0, y: 0, sx: 0, sy: 0 };
+    addEventListener('pointermove', e => { ptr.x = (e.clientX / innerWidth) * 2 - 1; ptr.y = (e.clientY / innerHeight) * 2 - 1; }, { passive: true });
+
+    const clock = new THREE.Clock();
+    const P = new THREE.Vector3(), L = new THREE.Vector3();
+    let running = false, inView = true, shown = false, sp = 0;
+    const loadStart = performance.now();
+    function reveal() {
+      if (shown) return;
+      shown = true;
+      pin.classList.remove('no-3d');
+      canvas.classList.add('is-on');
+      window.__stageReady = true;
+    }
+    function draw(t) {
+      sp += ((window.heroProgress || 0) - sp) * 0.12;
+      const k = ease(clamp(sp, 0, 1)), still = 1 - k;
+      ptr.sx += (ptr.x - ptr.sx) * 0.05; ptr.sy += (ptr.y - ptr.sy) * 0.05;
+      P.lerpVectors(wide.pos, close.pos, k); L.lerpVectors(wide.look, close.look, k);
+      if (!reduce) {
+        const breathe = Math.sin(t * 0.32) * 0.5 + Math.sin(t * 0.13) * 0.5;
+        P.z += breathe * 0.2 * still * still;
+        P.x += (Math.sin(t * 0.19) * 0.07 + ptr.sx * 0.1) * still;
+        P.y += (Math.sin(t * 0.23) * 0.02 - ptr.sy * 0.05) * still;
+        motes.rotation.y = t * 0.01; motes.position.y = Math.sin(t * 0.2) * 0.02;
+      }
+      camera.position.copy(P); camera.lookAt(L);
+      renderer.render(scene, camera);
+    }
+    function frame() {
+      if (!running) return;
+      draw(clock.getElapsedTime());
+      if (!shown) {
+        if (screenMat.userData.live) screenMat.userData.liveFrames++;
+        if ((screenMat.userData.liveFrames || 0) >= 2 || (performance.now() - loadStart > 4000 && screenMat.map)) reveal();
+      }
+      requestAnimationFrame(frame);
+    }
+    function setRunning() {
+      const should = inView && !document.hidden;
+      vids.forEach(v => { if (should) v.play().catch(() => {}); else v.pause(); });
+      if (should && !running) { running = true; requestAnimationFrame(frame); }
+      else if (!should) running = false;
+    }
+    new ResizeObserver(() => { frameShots(); if (!running) draw(clock.getElapsedTime()); }).observe(pin);
+    new IntersectionObserver(([en]) => { inView = en.isIntersecting; setRunning(); }).observe(hero);
+    document.addEventListener('visibilitychange', setRunning);
+    frameShots();
+    setRunning();
+  </script>
+</body>
+
+</html>
